@@ -1,17 +1,27 @@
- <div align="center">
-
 # Felipe Santana Lopes
 
-<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0077B5&center=true&vcenter=true&width=550&lines=Desenvolvedor+de+Software+Multiplataforma;Full+Stack+Developer;Engenharia+de+Software">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0077B5&center=true&vcenter=true&width=550&lines=Desenvolvedor+de+Software+Multiplataforma;Full+Stack+Developer;Engenharia+de+Software" alt="Apresentação animada" />
-</a>
+<div align="center">
 
-<br><br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0077B5&center=true&vCenter=true&width=550&lines=Full+Stack+Developer+in+Development;Software+Development+Student;Building+Real-World+Applications" alt="Apresentação animada" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/felipe-santana-lopes-76ba77244)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/7lipe7)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fsantanalopes3@gmail.com)
-[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.felipesantana.dev.br/)
+  <p>
+    Estudante de Desenvolvimento de Software Multiplataforma na FATEC Araras.
+    <br>
+    Desenvolvedor em formação, interessado em engenharia de software e soluções web.
+  </p>
+
+  <a href="https://linkedin.com/in/felipe-santana-lopes-76ba77244">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/7lipe7">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="mailto:fsantanalopes3@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://www.felipesantana.dev.br/">
+    <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio">
+  </a>
 
 </div>
 
@@ -19,43 +29,77 @@
 
 ## Sobre mim
 
-Estudante de **Desenvolvimento de Software Multiplataforma na FATEC Araras**, com formação técnica em Desenvolvimento de Sistemas pela ETEC.
+Sou estudante de **Desenvolvimento de Software Multiplataforma na FATEC Araras**, com formação técnica em Desenvolvimento de Sistemas pela ETEC Prefeito Alberto Feres.
 
-Tenho experiência prática no desenvolvimento de aplicações web completas, trabalhando com integração entre front-end, back-end, APIs REST e bancos de dados relacionais.
+Meu foco é o desenvolvimento de aplicações **Full Stack**, atuando na construção de interfaces, desenvolvimento de APIs, integração entre sistemas e modelagem de bancos de dados relacionais.
 
-Tenho interesse em arquitetura de software, engenharia de sistemas e desenvolvimento de soluções que atendam a necessidades reais. Busco constantemente aprimorar minhas habilidades técnicas por meio de estudos e projetos práticos.
+Tenho experiência prática em projetos acadêmicos e aplicações voltadas a necessidades reais, utilizando tecnologias como React, TypeScript, Node.js, PHP, MySQL e PostgreSQL.
 
-**Objetivo profissional:** conquistar uma oportunidade de estágio ou posição júnior em Tecnologia da Informação, com foco em Desenvolvimento Web, Back-end ou Full Stack.
+Tenho interesse em arquitetura de software, engenharia de sistemas, qualidade de código e desenvolvimento de soluções escaláveis.
+
+**Objetivo profissional:** oportunidade de estágio em Desenvolvimento de Software, com foco em desenvolvimento Full Stack.
 
 ---
 
 ## Tecnologias e ferramentas
 
-| Categoria | Tecnologias |
-|:---|:---|
-| **Linguagens** | `JavaScript` `TypeScript` `PHP` `Java` `Python` `C` `C++` |
-| **Front-end** | `HTML5` `CSS3` `React` `Vite` `Bootstrap` |
-| **Back-end** | `Node.js` `APIs REST` `JWT` `Autenticação e Autorização` |
-| **Bancos de dados** | `MySQL` `PostgreSQL` `SQL` `Supabase` |
-| **Ferramentas** | `Git` `GitHub` `Docker` `Linux` `DBeaver` `VS Code` |
+### Linguagens de programação
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+
+### Front-end
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+
+### Back-end e banco de dados
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+- APIs REST
+- Autenticação e autorização
+- JWT
+- Modelagem de dados
+- SQL
+
+### Ferramentas e ambiente
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white)
 
 ---
 
 ## Projetos em destaque
 
-### DinDin — Sistema de Gestão Financeira
+### AbasteceMais — Plataforma de comparação de combustíveis
 
-Aplicação web para gerenciamento de finanças pessoais.
+Aplicação web instalável (PWA) voltada à comparação de combustíveis e estimativa de custos de deslocamento.
 
-- Cadastro e gerenciamento de receitas e despesas.
-- Integração entre front-end e back-end por meio de API REST.
-- Autenticação e gerenciamento de usuários.
-- Painel administrativo e controle de transações.
-- Organização e persistência de dados.
+- Cadastro e gerenciamento de veículos.
+- Consulta de informações de consumo dos veículos.
+- Planejamento de trajetos.
+- Estimativa de consumo e custo de combustível.
+- Integração entre serviços e APIs externas.
 
-**Tecnologias:** React, JavaScript, Node.js e APIs REST.
+**Tecnologias:** React, TypeScript, Node.js, Express e PostgreSQL.
 
-**Repositório:** [github.com/7lipe7/dindin](https://github.com/7lipe7/dindin)
+[Repositório no GitHub](https://github.com/7lipe7/AbasteceMais)
 
 ### Lari Amigurumi — E-commerce
 
@@ -66,11 +110,11 @@ Plataforma desenvolvida para uma loja real de produtos artesanais.
 - Painel administrativo.
 - Controle de disponibilidade e status dos produtos.
 - Integração com banco de dados e armazenamento de imagens.
-- Políticas de segurança e controle de acesso.
+- Autenticação e controle de acesso.
 
-**Tecnologias:** React, TypeScript, Supabase e Vercel.
+**Tecnologias:** React, JavaScript, Supabase e Vercel.
 
-**Projeto online:** [lariamigurumi.com](https://lariamigurumi.com/)
+[Visitar aplicação](https://lariamigurumi.com/)
 
 ### Amora Banho e Tosa — Sistema de Gestão
 
@@ -80,20 +124,35 @@ Sistema desenvolvido como Projeto Integrador na FATEC.
 - Controle de serviços e agendamentos.
 - Dashboard administrativo.
 - Autenticação e controle de acesso.
-- Arquitetura MVC e organização das funcionalidades.
+- Arquitetura MVC.
 - Modelagem e estruturação de banco de dados.
 
 **Tecnologias:** PHP, MySQL, JavaScript, Bootstrap e Docker.
+
+### DinDin — Sistema de Gestão Financeira
+
+Aplicação web para gerenciamento de finanças pessoais.
+
+- Cadastro e gerenciamento de receitas e despesas.
+- Integração entre front-end e back-end por API REST.
+- Autenticação e gerenciamento de usuários.
+- Painel administrativo.
+- Persistência e organização de dados.
+
+**Tecnologias:** React, JavaScript e Node.js.
+
+[Repositório no GitHub](https://github.com/7lipe7/dindin)
 
 ---
 
 ## Atualmente estudando
 
-- **Estrutura de Dados:** algoritmos, estruturas e análise de problemas computacionais.
+- **Estrutura de Dados:** algoritmos, estruturas e análise de complexidade.
 - **Matemática da Computação:** fundamentos matemáticos aplicados à computação.
-- **Programação Orientada a Objetos:** conceitos de POO utilizando Java.
-- **Desenvolvimento Web:** JavaScript, TypeScript, Node.js e React.
-- **Banco de Dados:** SQL, modelagem e organização de dados.
+- **JavaScript e TypeScript:** lógica, programação e desenvolvimento de aplicações.
+- **Desenvolvimento Full Stack:** React, Node.js e integração de APIs.
+- **Banco de Dados:** SQL, PostgreSQL e modelagem relacional.
+- **Linux:** administração básica, terminal e gerenciamento de sistemas.
 - **Engenharia de Software:** arquitetura, organização e boas práticas de desenvolvimento.
 
 ---
@@ -102,18 +161,20 @@ Sistema desenvolvido como Projeto Integrador na FATEC.
 
 **FATEC Araras**
 
-Desenvolvimento de Software Multiplataforma (DSM)  
+Tecnologia em Desenvolvimento de Software Multiplataforma (DSM)
+
 `2026 – 2028` | Cursando
 
 **ETEC Prefeito Alberto Feres**
 
-Técnico em Desenvolvimento de Sistemas  
+Técnico em Desenvolvimento de Sistemas
+
 `2023 – 2025` | Concluído
 
 ---
 
 <div align="center">
 
-*Aprendizado contínuo, desenvolvimento de soluções reais e evolução constante em Engenharia de Software.*
+  **Aprendizado contínuo. Código com propósito. Evolução constante.**
 
 </div>
