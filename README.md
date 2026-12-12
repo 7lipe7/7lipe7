@@ -86,6 +86,21 @@ Tenho interesse em arquitetura de software, engenharia de sistemas, qualidade de
 
 ## Projetos em destaque
 
+### Veranto — Plataforma de Transformação Visual com IA
+
+Aplicação web voltada à transformação de projetos de paisagismo, jardins e ambientes em visualizações fotorrealistas utilizando inteligência artificial.
+
+- Transformação de imagens por meio de inteligência artificial.
+- Interpretação de instruções personalizadas (*prompts*).
+- Geração de visualizações fotorrealistas.
+- Preservação da composição e das características do projeto original.
+- Aplicação hospedada e em fase de testes de segurança.
+- Análise de segurança utilizando OWASP ZAP e Nikto.
+
+[Visitar aplicação](:https://verdeforma-beta.vercel.app)
+
+**Tecnologias:** inserir a stack efetivamente utilizada no projeto.
+
 ### AbasteceMais — Plataforma de comparação de combustíveis
 
 Aplicação web instalável (PWA) voltada à comparação de combustíveis e estimativa de custos de deslocamento.
