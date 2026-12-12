@@ -97,7 +97,7 @@ Aplicação web voltada à transformação de projetos de paisagismo, jardins e 
 - Aplicação hospedada e em fase de testes de segurança.
 - Análise de segurança utilizando OWASP ZAP e Nikto.
 
-[Visitar aplicação](:https://verdeforma-beta.vercel.app)
+[Visitar aplicação](https://verdeforma-beta.vercel.app/login)
 
 **Tecnologias:** inserir a stack efetivamente utilizada no projeto.
 
