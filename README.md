@@ -99,7 +99,7 @@ para validar componentes React e fluxos de navegação.
 - 3 testes E2E aprovados.
 - Build e lint aprovados.
 
-[Ver relatório técnico](../../releases/latest)
+[Ver relatório técnico]([../../releases/latest](https://github.com/7lipe7/portifolio_felipe/releases))
 
 ## Projetos em destaque
 
