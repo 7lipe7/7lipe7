@@ -84,6 +84,23 @@ Tenho interesse em arquitetura de software, engenharia de sistemas, qualidade de
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white)
 
+## Qualidade de software
+
+O portfólio possui uma suíte de testes automatizados
+para validar componentes React e fluxos de navegação.
+
+- Vitest: testes de componentes.
+- React Testing Library: validação da interface.
+- Playwright: testes ponta a ponta.
+- Chromium: execução dos testes E2E.
+
+**Resultados:**
+- 3 testes de componentes aprovados.
+- 3 testes E2E aprovados.
+- Build e lint aprovados.
+
+[Ver relatório técnico](../../releases/latest)
+
 ## Projetos em destaque
 
 ### Veranto — Plataforma de Transformação Visual com IA
